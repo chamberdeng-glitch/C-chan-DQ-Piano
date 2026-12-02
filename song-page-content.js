@@ -1876,7 +1876,7 @@ window.songPageContent = {
   },
   "XI-4": {
     "slug": "the-hero-goes-forth-with-determination",
-    "uploadDate": "2026-03-20T03:30:00-07:00",
+    "uploadDate": "2026-11-28T11:00:25Z",
     "lead": "",
     "description": "",
     "timestamps": [],

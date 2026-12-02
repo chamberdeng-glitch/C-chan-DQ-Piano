@@ -2302,9 +2302,9 @@ window.songReferenceData = {
       "sortNumber": 4,
       "songTitle": "勇者は征く",
       "category": "フィールド",
-      "videoUrl": "https://www.youtube.com/watch?v=Pu9o2vfflx4&t=4606s",
-      "difficultyLabel": "",
-      "difficultyStars": null
+      "videoUrl": "https://www.youtube.com/watch?v=Qi9fFSSbSUg",
+      "difficultyLabel": "中級",
+      "difficultyStars": 3
     },
     {
       "id": "XI-5",
