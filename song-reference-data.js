@@ -1839,9 +1839,9 @@ window.songReferenceData = {
       "sortNumber": 15,
       "songTitle": "負けるものか",
       "category": "通常戦闘",
-      "videoUrl": "",
-      "difficultyLabel": "",
-      "difficultyStars": null
+      "videoUrl": "https://www.youtube.com/watch?v=ukQ9zBwLZyo",
+      "difficultyLabel": "上級",
+      "difficultyStars": 5
     },
     {
       "id": "IX-16",

@@ -1613,6 +1613,14 @@ window.songPageContent = {
     "timestamps": [],
     "performanceDuration": "4:05"
   },
+  "IX-15": {
+    "slug": "build-up-to-victory",
+    "uploadDate": "2026-12-05T11:00:13Z",
+    "lead": "",
+    "description": "",
+    "timestamps": [],
+    "performanceDuration": "2:37"
+  },
   "IX-16": {
     "slug": "gloomy-cavern",
     "uploadDate": "2026-10-10T11:00:27Z",
