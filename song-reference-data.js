@@ -1974,9 +1974,9 @@ window.songReferenceData = {
       "sortNumber": 30,
       "songTitle": "決戦の時",
       "category": "ボス戦闘",
-      "videoUrl": "",
-      "difficultyLabel": "",
-      "difficultyStars": null
+      "videoUrl": "https://www.youtube.com/watch?v=aKi0Bq7U3_E",
+      "difficultyLabel": "上級",
+      "difficultyStars": 5
     },
     {
       "id": "IX-31",

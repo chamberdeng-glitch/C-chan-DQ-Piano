@@ -1717,6 +1717,14 @@ window.songPageContent = {
     "timestamps": [],
     "performanceDuration": "4:14"
   },
+  "IX-30": {
+    "slug": "final-battle",
+    "uploadDate": "2026-12-19T11:00:27Z",
+    "lead": "",
+    "description": "",
+    "timestamps": [],
+    "performanceDuration": "3:55"
+  },
   "X-1": {
     "slug": "overture-x",
     "uploadDate": "2025-12-24T19:00:38-08:00",
