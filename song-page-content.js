@@ -1671,6 +1671,14 @@ window.songPageContent = {
     "watchTimestampOnYouTube": true,
     "watchSleepMedleyVolume": 3
   },
+  "IX-23": {
+    "slug": "confused-ambitions",
+    "uploadDate": "2026-12-27T11:00Z",
+    "lead": "",
+    "description": "",
+    "timestamps": [],
+    "performanceDuration": "3:54"
+  },
   "IX-24": {
     "slug": "altar-of-change",
     "uploadDate": "2026-10-17T04:00:02-07:00",

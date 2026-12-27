@@ -1911,9 +1911,9 @@ window.songReferenceData = {
       "sortNumber": 23,
       "songTitle": "渦巻く欲望",
       "category": "ボス戦闘",
-      "videoUrl": "",
-      "difficultyLabel": "",
-      "difficultyStars": null
+      "videoUrl": "https://www.youtube.com/watch?v=JFA3tisQtNI",
+      "difficultyLabel": "上級",
+      "difficultyStars": 5
     },
     {
       "id": "IX-24",
