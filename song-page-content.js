@@ -1597,6 +1597,14 @@ window.songPageContent = {
     "timestamps": [],
     "performanceDuration": "2:44"
   },
+  "IX-12": {
+    "slug": "prologue-to-tragedy",
+    "uploadDate": "2026-12-29T11:00:21Z",
+    "lead": "",
+    "description": "",
+    "timestamps": [],
+    "performanceDuration": "2:13"
+  },
   "IX-13": {
     "slug": "hills-and-meadows",
     "uploadDate": "2026-07-11T04:00:23-07:00",

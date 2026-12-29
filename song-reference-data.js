@@ -1812,9 +1812,9 @@ window.songReferenceData = {
       "sortNumber": 12,
       "songTitle": "悲壮なるプロローグ",
       "category": "プロローグ",
-      "videoUrl": "",
-      "difficultyLabel": "",
-      "difficultyStars": null
+      "videoUrl": "https://www.youtube.com/watch?v=auTenjGnZGE",
+      "difficultyLabel": "初中級",
+      "difficultyStars": 2
     },
     {
       "id": "IX-13",
