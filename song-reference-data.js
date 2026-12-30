@@ -1713,9 +1713,9 @@ window.songReferenceData = {
       "sortNumber": 1,
       "songTitle": "序曲",
       "category": "オープニング",
-      "videoUrl": "https://www.youtube.com/watch?v=RXEvjVzl9wY&t=953s",
-      "difficultyLabel": "",
-      "difficultyStars": null
+      "videoUrl": "https://www.youtube.com/watch?v=PYuswgLGUm4",
+      "difficultyLabel": "中上級",
+      "difficultyStars": 4
     },
     {
       "id": "IX-2",

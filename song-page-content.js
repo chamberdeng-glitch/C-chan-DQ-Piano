@@ -1511,11 +1511,11 @@ window.songPageContent = {
   },
   "IX-1": {
     "slug": "overture-ix",
-    "uploadDate": "2025-12-24T19:00:38-08:00",
+    "uploadDate": "2026-12-30T10:30:21Z",
     "lead": "",
     "description": "",
     "timestamps": [],
-    "performanceDuration": "1:59"
+    "performanceDuration": "1:57"
   },
   "IX-2": {
     "slug": "intermezzo",
