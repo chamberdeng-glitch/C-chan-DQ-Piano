@@ -1983,18 +1983,18 @@ window.songReferenceData = {
       "sortNumber": 31,
       "songTitle": "星空へ",
       "category": "エンディング",
-      "videoUrl": "",
-      "difficultyLabel": "",
-      "difficultyStars": null
+      "videoUrl": "https://www.youtube.com/watch?v=ioACj_ivXxE",
+      "difficultyLabel": "初中級",
+      "difficultyStars": 2
     },
     {
       "id": "IX-32",
       "sortNumber": 32,
       "songTitle": "星空の守り人",
       "category": "エンディング",
-      "videoUrl": "",
-      "difficultyLabel": "",
-      "difficultyStars": null
+      "videoUrl": "https://www.youtube.com/watch?v=ioACj_ivXxE&t=92s",
+      "difficultyLabel": "上級",
+      "difficultyStars": 5
     }
   ],
   "X": [

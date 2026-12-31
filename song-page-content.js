@@ -1741,6 +1741,22 @@ window.songPageContent = {
     "timestamps": [],
     "performanceDuration": "3:55"
   },
+  "IX-31": {
+    "slug": "journey-to-the-star-filled-skies",
+    "uploadDate": "2026-12-31T08:00:00Z",
+    "lead": "",
+    "description": "",
+    "timestamps": [],
+    "performanceDuration": "1:32"
+  },
+  "IX-32": {
+    "slug": "defender-of-the-star-filled-skies",
+    "uploadDate": "2026-12-31T08:00:00Z",
+    "lead": "",
+    "description": "",
+    "timestamps": [],
+    "performanceDuration": "5:02"
+  },
   "X-1": {
     "slug": "overture-x",
     "uploadDate": "2025-12-24T19:00:38-08:00",
